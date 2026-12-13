@@ -12,8 +12,8 @@ const photos = [
     caption: "Alabanza",
   },
   {
-    src: "/images/comunidad/musica.webp",
-    alt: "Músico tocando el bajo durante el culto.",
+    src: "/images/comunidad/musica.webp?v=2",
+    alt: "Músico tocando el bajo en el escenario, acompañado por el tecladista.",
     caption: "Música",
   },
   {

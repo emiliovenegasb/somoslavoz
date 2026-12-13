@@ -43,7 +43,7 @@ export default function RootLayout({
         <link
           rel="preload"
           as="image"
-          href="/images/fondo_main.webp"
+          href="/images/fondo_main.webp?v=4"
           type="image/webp"
           fetchPriority="high"
         />
