@@ -5,7 +5,7 @@ import { PASTORS_NAMES, PASTORS_TITLE } from "@/lib/site"
 
 export function WelcomeSection() {
   return (
-    <section className="py-20 lg:py-32 bg-background" id="about">
+    <section className="overflow-x-hidden py-20 lg:py-32 bg-background" id="about">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Image — ancho acotado para que la altura (4/5) no estire tanto la sección */}

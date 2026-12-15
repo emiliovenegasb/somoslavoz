@@ -221,6 +221,16 @@ export function formatHoraEvento(hora: string, horaFin?: string): string {
   return horaFin ? `${hora} – ${horaFin}` : hora
 }
 
+/** Texto corto de ubicación para tarjetas compactas (p. ej. en el home). */
+export function formatLugarResumen(lugar: string): string {
+  const texto = lugar.trim()
+  if (!texto) return "Templo Central"
+  if (/templo central/i.test(texto) || /tacora/i.test(texto)) return "Templo Central"
+  const primeraParte = texto.split(",")[0]?.trim()
+  if (texto.length > 36 && primeraParte) return primeraParte
+  return texto
+}
+
 /** Limita la agenda a eventos dentro de los próximos meses. */
 export function eventosInVisibleWindow(eventos: EventoAgenda[], monthsAhead = 2): EventoAgenda[] {
   const end = addMonths(startOfMonth(new Date()), monthsAhead + 1)

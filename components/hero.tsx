@@ -68,7 +68,7 @@ export function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-24 pt-20 text-center sm:px-6 sm:pb-28 sm:pt-24 lg:px-8">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-3 pb-20 pt-20 text-center min-[590px]:px-4 min-[590px]:pb-24 sm:px-6 sm:pb-28 sm:pt-24 lg:px-8">
         <p
           className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-primary-foreground/90 sm:mb-4 sm:text-sm sm:tracking-widest"
           style={{ fontFamily: "var(--font-heading)" }}
@@ -77,7 +77,7 @@ export function Hero() {
         </p>
 
         <h1
-          className="mb-5 text-[1.75rem] font-bold leading-[1.15] text-primary-foreground sm:mb-6 sm:text-5xl md:text-6xl lg:text-7xl"
+          className="mb-4 text-[1.6rem] font-bold leading-[1.15] text-primary-foreground min-[590px]:mb-5 min-[590px]:text-[1.75rem] sm:mb-6 sm:text-5xl md:text-6xl lg:text-7xl"
           style={{ fontFamily: "var(--font-heading)" }}
         >
           <span className="block">Descubre esperanza.</span>
@@ -116,7 +116,7 @@ export function Hero() {
         </div>
 
         {/* Service Times Badge */}
-        <div className="mx-auto mt-8 flex w-fit max-w-full flex-col items-center justify-center gap-2 rounded-2xl border border-primary-foreground/20 bg-primary-foreground/10 px-4 py-3 backdrop-blur-sm sm:mt-16 sm:flex-row sm:gap-4 sm:rounded-full sm:px-6">
+        <div className="mx-auto mt-6 flex w-full max-w-md flex-col items-center justify-center gap-2 rounded-2xl border border-primary-foreground/20 bg-primary-foreground/10 px-3 py-2.5 backdrop-blur-sm min-[590px]:mt-8 min-[590px]:w-fit min-[590px]:max-w-full min-[590px]:px-4 min-[590px]:py-3 sm:mt-16 sm:flex-row sm:gap-4 sm:rounded-full sm:px-6">
           <div className="flex items-center gap-2">
             <div className="h-2 w-2 shrink-0 rounded-full bg-accent animate-pulse" />
             <span className="text-xs font-medium text-primary-foreground/90 sm:text-sm">
